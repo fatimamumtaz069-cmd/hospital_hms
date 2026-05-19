@@ -2,10 +2,10 @@
 session_start();
 
 // ─── DB CONNECTION ───────────────────────────────────────────
-$host = "localhost";
-$user = "root";
-$pass = "emerson@@123";
-$db   = "hms_db";
+$host = "sql105.infinityfree.com";
+$user = "if0_41963081";
+$pass = "ufBZfXxZS.JOGp90";
+$db = "if0_41963081_hospital_db";
 
 $conn = new mysqli($host, $user, $pass, $db);
 if ($conn->connect_error) {
