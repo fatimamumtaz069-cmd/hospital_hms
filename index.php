@@ -7,7 +7,7 @@ $user = "if0_41963081";
 $pass = "ufBZfXxZS.JOGp90";
 $db = "if0_41963081_hospital_db";
 
-$conn = new mysqli($host, $user, $pass, $db);
+$conn = new mysqli("sql105.infinityfree.com", "if0_41963081", "ufBZfXxZS.JOGp90", "if0_41963081_hospital_db", 3306);
 if ($conn->connect_error) {
     die("<div style='padding:30px;color:red;font-size:16px;'>❌ Database Connection Failed: " . $conn->connect_error . "</div>");
 }
